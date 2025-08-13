@@ -1,0 +1,42 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: white;
+  color: #1e1e2f;
+}
+.navigasi {
+  background-color: #1e1e2f;
+  color: white;
+  padding: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 98.5%;
+}
+
+.menu a {
+  color: #f1f1f1;
+  font-weight: 500;
+  margin: 0 10px;
+}
+
+.menu a:hover {
+  color: #0288d1;
+}
+
+.h1{text-align: center;
+text-decoration: underline;}
+
+.foto{
+    display: flex;
+}
+
+.semua{
+ width: 100%;
+ 
+}
+
+.foto {
+  margin: auto;
+  width:50%;
+}

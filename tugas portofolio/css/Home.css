@@ -1,0 +1,83 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: white;
+  color: #1e1e2f;
+}
+
+.navigasi {
+  background-color: #1e1e2f;
+  color: white;
+  padding: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 98%;
+}
+
+.container {
+  display: flex;
+  padding: 40px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.content {
+  width: 50%;
+  font-weight: bold;
+  margin-left: 300px;
+}
+
+.logo {
+  width: 50%;
+  text-align: center;
+}
+
+.logo img {
+  width: 350px;
+  transition: transform 0.3s;
+  margin-right: 180px;
+}
+
+.logo img:hover {
+  transform: scale(1.1);
+}
+
+.Nama {
+  font-weight: 700;
+  font-size: 18px;
+}
+
+span {
+  color: #1e1e2f;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #f1f1f1;
+  font-weight: 500;
+  margin: 0 10px;
+
+  }
+
+.menu a:hover {
+  color: #0288d1;
+}
+
+.tombol {
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #1e1e2f;
+  color: #ffffff;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+  margin-left: 330px;
+  
+}
+
+.tombol:hover {
+  background-color: #0288d1;
+  color: white;
+}

@@ -1,0 +1,86 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: white;
+  color: #1e1e2f;
+}
+.navigasi {
+  background-color: #1e1e2f;
+  color: white;
+  padding: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 98.5%;
+}
+
+.menu a {
+  color: #f1f1f1;
+  font-weight: 500;
+  margin: 0 10px;
+}
+
+.menu a:hover {
+  color: #0288d1;
+}
+
+.h1{text-align: center;
+text-decoration: underline;}
+
+.komen{
+  text-align: center;
+  margin-top: 90px;
+  
+}
+.text{
+border: solid #1e1e2f;
+border-radius: 5px;
+width: 300px;
+padding: 5px;
+margin-bottom: 8px;
+}
+.email{
+  border: solid #1e1e2f;
+  border-radius: 5px;
+  width: 300px;
+  padding: 5px;
+  margin-bottom: 8px;
+
+}
+
+.com{
+  border: solid #1e1e2f;
+  border-radius: 5px;
+  width: 300px;
+  margin-bottom: 8px;
+ 
+}
+.no{
+ margin-left: 868px;
+ background-color: #1e1e2f;
+ color: white;
+ border-radius: 5px;
+}
+
+button:hover {
+  color: #0288d1;
+}
+
+.no {
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #1e1e2f;
+  color: #ffffff;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+  margin-left: 845px;
+  font-weight: bold;
+  
+}
+
+.tombol:hover {
+  background-color: #0288d1;
+  color: white;
+}
